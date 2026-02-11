@@ -1,3 +1,4 @@
+import { Routes } from '@angular/router';
 import { RenderMode, ServerRoute } from '@angular/ssr';
 
 export const serverRoutes: ServerRoute[] = [
